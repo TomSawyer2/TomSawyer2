@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 💬 I'm TomSawyer2, a postgraduate student from [CUHK](https://cuhk.edu.hk/english/index.html), Hong Kong SAR, China
-- 🌱 Currently working on fullstack developing & ML
+- 💬 I'm TomSawyer2 from ByteDance
+- 🌱 Currently working on fullstack & agent Developing
 - 📫 Reach me at: tomsawyer2@foxmail.com
 
 ### Languages & Tools
