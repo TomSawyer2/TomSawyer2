@@ -20,4 +20,4 @@ Here are some ideas to get you started:
 - 📫 Reach me at: tomsawyer2@foxmail.com
 
 ### Languages & Tools
-![Tools](https://skills.syvixor.com/api/icons?i=claudeai,codex)
+![Tools](https://skills.syvixor.com/api/icons?i=claudeai,codex,antigravity)
